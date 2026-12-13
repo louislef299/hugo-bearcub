@@ -11,6 +11,9 @@ enableRobotsTXT = true
 # why you'd want to avoid inline styles, see
 # https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/style-src#unsafe_inline_styles
 [markup]
+  # The demo posts contain raw HTML on purpose
+  [markup.goldmark.renderer]
+    unsafe = true
   [markup.highlight]
     lineNos = true
     lineNumbersInTable = false
@@ -24,15 +27,15 @@ enableRobotsTXT = true
 [languages]
   [languages.en]
     title = "Bear Cub"
-    languageName = "en-US 🇺🇸"
-    LanguageCode = "en-US"
+    label = "en-US 🇺🇸"
+    locale = "en-US"
     contentDir = "content"
     [languages.en.params]
       madeWith = "Made with [Bear Cub](https://github.com/clente/hugo-bearcub)"
   [languages.pt]
     title = "Bear Cub"
-    languageName = "pt-BR 🇧🇷"
-    LanguageCode = "pt-BR"
+    label = "pt-BR 🇧🇷"
+    locale = "pt-BR"
     contentDir = "content.pt"
     [languages.pt.params]
       madeWith = "Feito com [Bear Cub](https://github.com/clente/hugo-bearcub)"
